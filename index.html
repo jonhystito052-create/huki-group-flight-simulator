@@ -1,0 +1,58 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HUKI GROUP Flight Simulator</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cesium@1.124.0/Build/Cesium/Widgets/widgets.css">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="ui.css"></head><body>
+<div id="globo"></div>
+<main id="inicio">
+ <h1>HUKI GROUP<span>Flight Simulator</span></h1>
+ <nav>
+  <button id="voar" class="principal"><i data-lucide="plane-takeoff"></i>VOAR</button>
+  <button disabled><i data-lucide="route"></i>PLANEJAMENTO DE VOO<small>Chega na etapa 2</small></button>
+  <button data-config><i data-lucide="settings"></i>CONFIGURAÇÕES</button>
+ </nav>
+</main>
+<div id="voo" hidden>
+ <aside id="menu">
+  <button id="seta" aria-label="Abrir menu" aria-expanded="false"><i data-lucide="chevron-left"></i></button>
+  <div id="itens">
+   <button id="sbsp"><i data-lucide="map-pin"></i>CONGONHAS</button>
+   <button id="nav"><i data-lucide="navigation"></i>NAVEGAÇÃO</button>
+   <button data-config><i data-lucide="sliders-horizontal"></i>AJUSTES</button>
+   <button id="sair"><i data-lucide="house"></i>INÍCIO</button>
+  </div>
+ </aside>
+ <output id="dados"></output>
+ <output id="rel" hidden></output>
+ <label id="vel">Velocidade <b>0</b> kt<input type="range" min="0" max="600" step="10" value="0"></label>
+ <div id="altura"><button data-h="1" aria-label="Subir"><i data-lucide="chevron-up"></i></button><button data-h="-1" aria-label="Descer"><i data-lucide="chevron-down"></i></button></div>
+</div>
+<dialog id="config"><form method="dialog">
+ <h2>Configurações</h2>
+ <label>Token do Cesium ion<input id="token" type="password" autocomplete="off"></label>
+ <label>Qualidade<select id="qual"><option value="8">Economia</option><option value="4" selected>Equilibrada</option><option value="2">Alta</option></select></label>
+ <button value="ok">Salvar</button>
+</form></dialog>
+<p id="aviso" role="status"></p>
+<script src="https://cdn.jsdelivr.net/npm/cesium@1.124.0/Build/Cesium/Cesium.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<script src="globo.js"></script><script src="sbsp.js"></script><script src="app.js"></script>
+<script src="outairport.js"></script><script src="sol.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="infra.js"></script>
+<script src="AirportTerrainCorrection.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script><script src="ui.js"></script><script src="pilot.js"></script><script src="e170.js"></script><script src="max10.js"></script><script src="b767.js"></script><script src="legacy500.js"></script><script src="legacy650.js"></script><script src="b777.js"></script><script src="b777-200.js"></script>
+<script src="efeitos.js"></script>
+<script src="atualizacao.js"></script>
+<script src="admin.js"></script>
+<script src="navegacao.js"></script>
+<script src="trafego.js"></script>
+<script src="config-mp.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/colyseus.js@0.15.28/dist/colyseus.js"></script>
+<script src="multiplayer.js"></script>
+<script src="spotter.js"></script>
+<script src="livery.js"></script>
+</body></html>

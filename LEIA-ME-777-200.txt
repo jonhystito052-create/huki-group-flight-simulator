@@ -1,0 +1,24 @@
+777-200ER (PW4090) branco + trocador de livery
+
+ENVIAR PARA O GITHUB
+1. Extraia o .zip (app Arquivos no iPhone).
+2. No repositório: Add file > Upload files > selecione TODOS os arquivos.
+3. Commit changes. index.html, livery.js e efeitos.js substituem os atuais.
+4. Abra o site com ?v=64 no final do endereço.
+
+SOM DO MOTOR
+pw4090-motor1.wav (marcha lenta) e pw4090-motor2.wav (potência) são
+sintetizados, não são gravação. Para trocar, envie arquivos WAV com os
+mesmos nomes. Flaps e trem usam os b777-*.wav que já estão no repositório.
+
+PINTAR
+1. Abra 777-200-guia.png num app com camadas.
+2. Pinte numa camada acima, usando 777-200-pintura.png como fundo.
+   Textos: na faixa de fuselagem de cima (lado esquerdo) escreva normal;
+   na de baixo (lado direito) escreva girado 180 graus.
+3. Salve 2048 x 2048, sem as linhas do guia.
+4. No jogo: "Livery do 777-200" > escolha a imagem.
+
+Dados de voo aproximados, não certificados.
+Modelo e textura base: arquivo enviado por você (paintkit TFS B77L). Confira
+a licença do autor antes de publicar o site.
